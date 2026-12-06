@@ -19,6 +19,7 @@ import {
   FileBadge,
   Play,
   ExternalLink,
+  FileText,
   Users,
   Target,
 } from 'lucide-react'
@@ -263,17 +264,28 @@ function App() {
           </p>
 
           <div className="hero-buttons">
-            <a href="#projects" className="primary-button">
-              Explore My Work <ArrowRight size={19} />
-            </a>
+  <a href="#projects" className="primary-button">
+    Explore My Work <ArrowRight size={19} />
+  </a>
 
-            <a
-              href="mailto:nikithanair06@gmail.com"
-              className="secondary-button"
-            >
-              Contact Me <Mail size={19} />
-            </a>
-          </div>
+  <a
+    href="mailto:nikithanair06@gmail.com"
+    className="secondary-button"
+  >
+    Contact Me <Mail size={19} />
+  </a>
+
+  <a
+    href="documents/Nikitha_Nair_Resume.pdf"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="secondary-button"
+  >
+    <FileText size={19} />
+    View Resume
+    <ExternalLink size={14} />
+  </a>
+</div>
 
           <div className="social-links">
             <a
