@@ -3257,3 +3257,67 @@ button {
     transform: none;
   }
 }
+/* MOBILE EXPERIENCE CAROUSEL */
+@media (max-width: 600px) {
+  .experience-grid {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 18px;
+
+    padding: 10px 4px 20px;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: none;
+  }
+
+  .experience-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .experience-card {
+    flex: 0 0 88%;
+    min-width: 0;
+    box-sizing: border-box;
+    scroll-snap-align: center;
+  }
+
+  .experience-card:hover {
+    transform: none;
+  }
+}
+/* MOBILE ACHIEVEMENTS CAROUSEL */
+@media (max-width: 600px) {
+  .achievements-grid {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 18px;
+
+    padding: 10px 4px 20px;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+
+    scrollbar-width: none;
+  }
+
+  .achievements-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .achievement-card {
+    flex: 0 0 88%;
+    min-width: 0;
+    box-sizing: border-box;
+    scroll-snap-align: center;
+  }
+
+  .achievement-card:hover {
+    transform: none;
+  }
+}
