@@ -247,7 +247,11 @@ function App() {
             <Sparkles size={16} />
             Welcome to my digital space
           </div>
-
+        <img
+          src="/nikitha.jpeg"
+          alt="Nikitha Nair"
+          className="hero-mobile-photo"
+        />
           <p className="hero-greeting">Hello, I'm</p>
 
           <h1>

@@ -3321,3 +3321,34 @@ button {
     transform: none;
   }
 }
+/* MOBILE HERO PROFILE PHOTO */
+.hero-mobile-photo {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .hero-mobile-photo {
+    display: block;
+    float: right;
+    width: 112px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 5px 0 12px 14px;
+    border: 2px solid #7775f5;
+    box-shadow: 0 5px 20px rgba(120, 90, 255, 0.2);
+    .hero h2 {
+      clear: both;
+    }
+  }
+
+  /* Hide the original large photo on mobile */
+  .hero-visual {
+    display: none !important;
+  }
+
+  /* Keep the description below the photo */
+  .hero-description {
+    clear: both;
+  }
+}
